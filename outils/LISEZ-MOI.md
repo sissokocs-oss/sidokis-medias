@@ -27,6 +27,9 @@ Version à publier de la vidéo de référence : `2026-12-09-qui-me-doit-accroch
 
 ## Série « argent » (13/12/2026)
 `argent_videos.py` : même moteur (`lot_engine.py`), captures neuves du garage fictif (base jetable, assistant sur téléphone 390 px × 3,
-bandeau de sauvegarde masqué pour la capture seulement). L'écran de fin est repris image par image de la vidéo de référence
-(`2026-12-09-qui-me-doit.mp4`, de 15,4 à 18,2 s) pour qu'il soit identique : la police italique d'origine n'est plus dans le conteneur.
+bandeau de sauvegarde masqué pour la capture seulement). Écran de fin : celui d'avant, à une ligne près : « OUVERTURE LE 11 JANVIER » devient « ESSAYEZ DÈS AUJOURD'HUI »
+(décision de Cheick du 14/12 à 0 h 03, #70). Limite : la police italique d'origine (Fraunces) manque dans le conteneur ; la phrase
+en italique utilise Gelasio Italic, très proche.
 `2026-12-14-combien-ce-mois.mp4` : « Combien j'ai facturé ce mois-ci ? » puis « Et qui n'a pas payé ? ». Contrôle 0,0 s : OK (97 %).
+`2026-12-16-trois-fois-sans-frais.mp4` : paiement en 3 fois sans frais (échéancier de la facture). `2026-12-20-fini-pas-facture.mp4` :
+« À facturer » (OR terminés sans facture) puis garde-fou « aucun devis accepté ». Contrôle 0,0 s : OK pour les trois.
