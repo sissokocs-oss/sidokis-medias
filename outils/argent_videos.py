@@ -66,5 +66,19 @@ V["a3-fini-pas-facture"] = [
   dict(kind="end", dur=2.8, tag="Demandez-le à Sidokis"),
 ]
 
+V["lancement"] = [
+  dict(kind="hook", dur=2.6, lines=[("SIDOKIS", 170, PAPIER, False), ("OUVRE", 200, AMBRE, False), ("EN AVANCE.", 150, AMBRE, True)],
+       sub="Logiciel de gestion de garage.", suby=1300, y=470),
+  dict(kind="card", dur=3.6, title=[("VOS CHIFFRES,", PAPIER), ("EN UNE QUESTION.", AMBRE)], img=A + "q0-answer.png",
+       box=BUB0, width=960, hl=(85, 1200, 1030, 1375), cap="L'assistant répond avec vos factures.", tilt=0.4),
+  dict(kind="card", dur=3.6, title=[("L'ATELIER", PAPIER), ("DANS LA POCHE.", AMBRE)], img=A + "mecano-liste.png",
+       box=(0, 0, 780, 760), width=900, cy=1020, hl=(30, 480, 750, 696), cap="Le mécanicien voit ses véhicules.", tilt=-0.4),
+  dict(kind="card", dur=3.6, title=[("LE CLIENT", PAPIER), ("SUIT EN DIRECT.", AMBRE)], img=A + "client-suivi.png",
+       box=(0, 0, 780, 760), width=900, cy=1020, hl=(30, 465, 750, 716), cap="Étape par étape, sur son téléphone.", tilt=0.3),
+  dict(kind="hook", dur=2.8, lines=[("30 JOURS", 190, AMBRE, False), ("OFFERTS.", 170, PAPIER, True)],
+       sub="Sans engagement.", suby=1050, y=600),
+  dict(kind="end", dur=2.8, tag="Créez votre garage maintenant"),
+]
+
 if __name__ == "__main__":
     render(sys.argv[1], V[sys.argv[1]])

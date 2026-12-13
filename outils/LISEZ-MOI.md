@@ -33,3 +33,4 @@ en italique utilise Gelasio Italic, très proche.
 `2026-12-14-combien-ce-mois.mp4` : « Combien j'ai facturé ce mois-ci ? » puis « Et qui n'a pas payé ? ». Contrôle 0,0 s : OK (97 %).
 `2026-12-16-trois-fois-sans-frais.mp4` : paiement en 3 fois sans frais (échéancier de la facture). `2026-12-20-fini-pas-facture.mp4` :
 « À facturer » (OR terminés sans facture) puis garde-fou « aucun devis accepté ». Contrôle 0,0 s : OK pour les trois.
+`2026-12-14-lancement-ouvre-en-avance.mp4` : annonce du lancement anticipé (décision de Cheick du 14/12) : « SIDOKIS OUVRE EN AVANCE », assistant, mécanicien, client, « 30 JOURS OFFERTS ». Contrôle 0,0 s : OK (98 %).
