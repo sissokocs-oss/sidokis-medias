@@ -19,3 +19,8 @@ Les vidéos au style crème (`2026-12-b1-*`) respectent déjà la règle.
 2026-12-11-devis-sans-reponse, 2026-12-12-mecanicien-telephone, 2026-12-13-passeport, 2026-12-14-chiffrage, 2026-12-15-piece-posee,
 2026-12-sidokis-carnet-de-sante, 2026-12-sidokis-qui-me-doit-v2, 2026-12-sidokis-suivi-en-direct.
 Utiliser à la place leur version `-accroche` quand elle existe.
+
+## Charte de référence (décision de Cheick, 13 décembre 2026)
+La charte de communication est **en tout point identique** à celle du Short « Qui me doit de l'argent ? Sidokis répond » (9/12, 1 192 vues) : `videos/2026-12-09-qui-me-doit.mp4` (moteur `lot_engine.py`, style ambre). Cela comprend la lumière ambre, les mots en capitales qui claquent, les cartes inclinées et l'éclair à chaque coupe. L'écran de fin reste celui d'avant : logo, phrase en italique, « OUVERTURE LE 11 JANVIER », « 30 jours d'essai gratuit, sans engagement », « sidokis.fr ». On n'y ajoute **pas** de signature « L'excellence technologique ». Cette charte ne change que si le succès redescend.
+Seul écart permis : la règle de la première image (accroche posée dès 0,0 s).
+Version à publier de la vidéo de référence : `2026-12-09-qui-me-doit-accroche.mp4`.
