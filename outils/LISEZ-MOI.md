@@ -24,3 +24,9 @@ Utiliser à la place leur version `-accroche` quand elle existe.
 La charte de communication est **en tout point identique** à celle du Short « Qui me doit de l'argent ? Sidokis répond » (9/12, 1 192 vues) : `videos/2026-12-09-qui-me-doit.mp4` (moteur `lot_engine.py`, style ambre). Cela comprend la lumière ambre, les mots en capitales qui claquent, les cartes inclinées et l'éclair à chaque coupe. L'écran de fin reste celui d'avant : logo, phrase en italique, « OUVERTURE LE 11 JANVIER », « 30 jours d'essai gratuit, sans engagement », « sidokis.fr ». On n'y ajoute **pas** de signature « L'excellence technologique ». Cette charte ne change que si le succès redescend.
 Seul écart permis : la règle de la première image (accroche posée dès 0,0 s).
 Version à publier de la vidéo de référence : `2026-12-09-qui-me-doit-accroche.mp4`.
+
+## Série « argent » (13/12/2026)
+`argent_videos.py` : même moteur (`lot_engine.py`), captures neuves du garage fictif (base jetable, assistant sur téléphone 390 px × 3,
+bandeau de sauvegarde masqué pour la capture seulement). L'écran de fin est repris image par image de la vidéo de référence
+(`2026-12-09-qui-me-doit.mp4`, de 15,4 à 18,2 s) pour qu'il soit identique : la police italique d'origine n'est plus dans le conteneur.
+`2026-12-14-combien-ce-mois.mp4` : « Combien j'ai facturé ce mois-ci ? » puis « Et qui n'a pas payé ? ». Contrôle 0,0 s : OK (97 %).
