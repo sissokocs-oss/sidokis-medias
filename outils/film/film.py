@@ -200,6 +200,15 @@ def caption(im, t, t0, t1, label, line):
     text_c(im, 470 + dy, label, F(SEMI, 40), AMBRE, a, spacing=7)
     text_c(im, 540 + dy, line, F(SERIF_I, 76 if len(line) < 34 else 62), PAPIER, a)
 
+ANN0, ANN1 = 4.9, 10.2      # la phrase de Cheick, en majuscules, reste ~5 s à l'écran
+def annonce(im, t):
+    if not (ANN0 <= t < ANN1): return
+    a = ease((t - ANN0) / .6) * (1 - ease((t - (ANN1 - .45)) / .45))
+    text_c(im, 250, "FORT DU SUCCÈS", F(BLACK, 76), PAPIER, a)
+    text_c(im, 340, "DE SA PHASE DE TEST,", F(BLACK, 76), PAPIER, a)
+    text_c(im, 450, "SIDOKIS OUVRE SES PORTES", F(BLACK, 62), AMBRE, a)
+    text_c(im, 535, "PLUS TÔT QUE PRÉVU !", F(BLACK, 74), AMBRE, a)
+
 def frame(t):
     bg = BG_A if t < FINAL0 else BG_A * (1 - ease((t - FINAL0) / 2)) + BG_B * ease((t - FINAL0) / 2)
     pulse = 1 + .05 * math.sin(t * 2 * math.pi / (60 / BPM))
@@ -214,10 +223,7 @@ def frame(t):
             y = -p * (H + 60)
             lightbar(im, y + H + 20, min(1, p * 4) * (1 - p * .5))
             im.alpha_composite(SHUTTER, (0, int(y)))
-        if t > T_SHUT1 - .6:
-            a = ease((t - T_SHUT1 + .6) / .8)
-            text_c(im, 440, "Fort du succès de sa phase de test,", F(SERIF_I, 64), PAPIER, a)
-            text_c(im, 525, "Sidokis ouvre plus tôt que prévu.", F(SERIF_SBI, 70), OR_, a)
+        annonce(im, t)
     elif t < CLOSE0:
         # scène 2 : la visite du logiciel, comme le verra le garagiste
         i = min(len(TOUR) - 1, int((t - TOUR0) / TOUR_D)); ti = t - TOUR0 - i * TOUR_D
@@ -231,7 +237,8 @@ def frame(t):
         mix = ease((ti - click_at - .08) / .35) if nxt else 0
         view = monitor(im, name, 0, zoom, nxt, mix, focus)
         particles(im, t, .55)
-        caption(im, t, TOUR0 + i * TOUR_D, TOUR0 + (i + 1) * TOUR_D, label, line)
+        if t < ANN1: annonce(im, t)
+        else: caption(im, t, max(ANN1, TOUR0 + i * TOUR_D), TOUR0 + (i + 1) * TOUR_D, label, line)
         # souris : elle se pose sur la page, puis va cliquer l'onglet suivant du menu
         if nxt:
             p0 = (focus[0] + 40, focus[1] + 30); p1 = link_pos(nxt)
