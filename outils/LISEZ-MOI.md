@@ -34,3 +34,22 @@ en italique utilise Gelasio Italic, très proche.
 `2026-12-16-trois-fois-sans-frais.mp4` : paiement en 3 fois sans frais (échéancier de la facture). `2026-12-20-fini-pas-facture.mp4` :
 « À facturer » (OR terminés sans facture) puis garde-fou « aucun devis accepté ». Contrôle 0,0 s : OK pour les trois.
 `2026-12-14-lancement-ouvre-en-avance.mp4` : annonce du lancement anticipé (décision de Cheick du 14/12) : « SIDOKIS OUVRE EN AVANCE », assistant, mécanicien, client, « 30 JOURS OFFERTS ». Contrôle 0,0 s : OK (98 %).
+
+## Revue de la réserve après l'ouverture (17/12/2026, consigne de Cheick : « Plus de 11 janvier. On a ouvert cette semaine ! »)
+Contrôle de l'écran de fin et du son de chaque vidéo de `videos/` (planche des fins : 36 fichiers).
+**Ne JAMAIS publier telles quelles** (fin non conforme à D-096) :
+- « Ouverture le 11 janvier » : 2026-12-03-ep1-par-quoi-commencer, 2026-12-08-ep2-quels-devis-relancer, 2026-12-09-qui-me-doit(-accroche),
+  2026-12-10-demo-piece-oubliee, 2026-12-11-devis-sans-reponse, 2026-12-12-mecanicien-telephone(-accroche), 2026-12-13-passeport,
+  2026-12-13-piece-posee-v3, 2026-12-14-chiffrage, 2026-12-15-passeport-plan-fixe, 2026-12-15-piece-posee(-accroche),
+  tous les 2026-12-b1-*, tous les 2026-12-sidokis-* ;
+- « Garages pilotes : gratuit jusqu'au 15 janvier » : 2026-11-29-qui-me-doit-de-l-argent ;
+- « Votre premier mois est offert » : 2026-12-14-film-sidokis-ouvre-ses-portes (prendre la version -final).
+**Muettes (−91 dB)** : tous les 2026-12-b1-* et 2026-12-sidokis-* ; à ne plus publier sans son.
+**Utilisables** : 2026-12-14-combien-ce-mois, 2026-12-14-film-sidokis-ouvre-ses-portes-final, 2026-12-14-lancement-ouvre-en-avance,
+2026-12-15-lancement-suite-22s-final, 2026-12-16-trois-fois-sans-frais, 2026-12-20-fini-pas-facture, 2026-12-18-plaquettes-courte,
+2026-12-19-pieces-manquantes-courte. Réserve : les fins ambre disent « 30 jours d'essai gratuit, sans engagement » (pas mot pour mot
+« 30 jours gratuits, sans engagement ») ; à aligner au prochain rendu.
+Correction type : `outils/version_courte.py source sortie musique.wav t_accroche t_ecran2 t_ecran3 t_fin` (style crème : 9,7 s,
+mouvement, musique originale de `outils/film/musique3.py`, fin corrigée). Limite : seul l'écran de fin et le son ont été revus ici ;
+une mention en cours de vidéo doit se vérifier sur une planche complète avant toute programmation.
+La phrase de la « Charte de référence » qui garde « OUVERTURE LE 11 JANVIER » à l'écran de fin est PÉRIMÉE (D-096).
