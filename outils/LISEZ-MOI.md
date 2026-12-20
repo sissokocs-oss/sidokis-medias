@@ -53,3 +53,11 @@ Correction type : `outils/version_courte.py source sortie musique.wav t_accroche
 mouvement, musique originale de `outils/film/musique3.py`, fin corrigée). Limite : seul l'écran de fin et le son ont été revus ici ;
 une mention en cours de vidéo doit se vérifier sur une planche complète avant toute programmation.
 La phrase de la « Charte de référence » qui garde « OUVERTURE LE 11 JANVIER » à l'écran de fin est PÉRIMÉE (D-096).
+
+## Diaporama photo TikTok (décision de Cheick du 20/12/2026 au soir, #70)
+Constat du 20/12 : sur TikTok, les deux seules publications au-dessus de 4 s de visionnage moyen sont des diaporamas photo
+(4,4 s et 5,0 s) ; aucune des 11 vidéos ne dépasse 3,2 s. Essai : un diaporama à la place d'une vidéo, sur un sujet absent de la semaine.
+`images/diaporama-2026-12-23-devis-accepte/` : « Le client accepte le devis sur son téléphone », 6 images 1080 × 1920 (charte ambre,
+captures neuves du garage fictif, base jetable). Captures : `outils/diaporama/devis_accepte_captures.py <dossier>` (serveur
+127.0.0.1, mot de passe tiré au hasard, jamais écrit) ; images : `outils/diaporama/devis_accepte_slides.py` (chemins du passage à adapter).
+Fin : « 30 JOURS GRATUITS, SANS ENGAGEMENT » (D-096), aucune date.
