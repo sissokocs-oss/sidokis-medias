@@ -61,3 +61,12 @@ Constat du 20/12 : sur TikTok, les deux seules publications au-dessus de 4 s de 
 captures neuves du garage fictif, base jetable). Captures : `outils/diaporama/devis_accepte_captures.py <dossier>` (serveur
 127.0.0.1, mot de passe tiré au hasard, jamais écrit) ; images : `outils/diaporama/devis_accepte_slides.py` (chemins du passage à adapter).
 Fin : « 30 JOURS GRATUITS, SANS ENGAGEMENT » (D-096), aucune date.
+
+`images/diaporama-2026-12-24-a-facturer/` (21/12, proposé, à valider par Cheick) : « Travail terminé, argent pas encaissé ? », 4 images,
+page « À facturer » réelle puis facture créée par « Facturer » (devis accepté au préalable, garage et identité fictifs). Outils :
+`outils/diaporama/a_facturer_captures.py <dossier>` puis `outils/diaporama/a_facturer_slides.py <captures> <sortie>`.
+
+## Signature fixe (décision de Cheick du 20/12/2026, D-112 (4))
+« Plus simple au quotidien. Plus d'argent en fin de mois. » à la fin de chaque nouvelle vidéo et de chaque nouveau visuel.
+`outils/fin_signature_ambre.py source sortie t_coupe_fin` la pose sur une vidéo ambre « ESSAYEZ DÈS AUJOURD'HUI » et corrige la ligne
+d'essai en « 30 jours gratuits, sans engagement » ; rien d'autre ne change. Premier usage : `2026-12-24-combien-ce-mois-signature.mp4`.
