@@ -11,7 +11,7 @@ import son                                                                    # 
 
 def main():
     cap, out = Path(sys.argv[1]), Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
-    quels = [int(a) for a in sys.argv[3:] if a.isdigit()] or [29, 30, 31, 1, 2, 3, 125, 126, 127, 128]; planche = "--images" in sys.argv
+    quels = [int(a) for a in (sys.argv[3:sys.argv.index("--images")] if "--images" in sys.argv else sys.argv[3:]) if a.isdigit()] or [29, 30, 31, 1, 2, 3, 125, 126, 127, 128]; planche = "--images" in sys.argv
     Image.open(ICI.parents[1] / "images/diaporama-2026-12-23-devis-accepte/6-fin.jpg").convert("RGB").crop((95, 455, 985, 785)).save(cap / "logo-brut.png")
     for j, t, (x0, y0, x1, y1) in ((25, 9.2, (84, 567, 940, 1331)), (26, 9.4, (64, 705, 960, 1044)), (27, 8.5, (64, 617, 960, 1223)), (28, 9.7, (64, 737, 960, 983))):
         v = next((ICI.parents[1] / "videos").glob(f"2026-12-{j}-*.mp4")); r = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(t), "-i", str(v), "-frames:v", "1", "-f", "image2pipe", "-c:v", "png", "-"], capture_output=True, check=True)
