@@ -1,0 +1,19 @@
+/* 02/01 : une seule phrase forte, en lettres qui remplissent l'écran. Un silence. Puis « SI. » */
+(() => {
+const ROUGE = "#d8261c", VERT = "#0b7f5b";
+/* Ligne étirée pour occuper exactement la largeur l et la hauteur h (capitales Anton). */
+function bloc(s, y, h, col, k = 9, l = 890) { if (k < 0) return; save(() => { c.font = `400 200px Anton`; const m = c.measureText(s), hh = m.actualBoundingBoxAscent, q = ease(k / .13), z = 1.5 - .5 * q; c.globalAlpha = Math.min(1, k / .05 + .02); c.translate(CX, y + h / 2); c.scale(z, z); c.scale(l / (m.actualBoundingBoxRight + m.actualBoundingBoxLeft), h / hh); c.textAlign = "left"; c.textBaseline = "alphabetic"; c.fillStyle = col; c.fillText(s, -(m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2, hh / 2); }); }
+V[2] = {
+  nom: "2027-01-02-jamais-dit-oui", duree: 11.4,
+  sons: { ambiance: "coeur", ev: [[.45, "impact"], [.95, "impact"], [1.45, "impact"], [2.3, "vide"], [4.9, "victoire"], [6.55, "pop"], [9.1, "boum"]] },
+  render(t) {
+    if (t < 2.3) { c.fillStyle = ROUGE; c.fillRect(0, 0, W, H); const b = i => { const k = t - .45 - i * .5; return k > 0 && k < .3 ? 1 + .06 * Math.exp(-k * 12) : 1; };
+      [["« J'AI", 250, 330], ["JAMAIS", 625, 440], ["DIT OUI. »", 1110, 330]].forEach(([s, y, h], i) => save(() => { c.translate(CX, y + h / 2); c.scale(b(i), b(i)); c.translate(-CX, -y - h / 2); bloc(s, y, h, i === 1 ? "#ffd34d" : "#fff"); })); txt("Le client, devant la facture.", CX, 1545, 62, "#fff", { g: 800 }); /* facture en bas */ save(() => { c.translate(CX, 1850); c.rotate(-.04 + .01 * tremble(t, 20)); rr(-420, -170, 840, 400, 16, "#fff"); txt("FACTURE", -370, -95, 58, "#14202a", { al: "left" }); txt("291,00 €", 370, -95, 72, ROUGE, { al: "right" }); c.fillStyle = "#c9d2d8"; c.fillRect(-370, -30, 740, 8); c.fillRect(-370, 10, 520, 8); }); }
+    else if (t < 4.85) { const k = t - 2.3; c.fillStyle = "#0b0d0f"; c.fillRect(0, 0, W, H); const n = Math.min(3, 1 + Math.floor(k / .4)); for (let i = 0; i < n; i++) cercle(CX - 170 + i * 170, 640, 44, "#fff"); txt("Il a dit oui au téléphone.", CX, 860, 72, "#fff", { g: 800, k: k - .7, doux: 1 }); txt("Vous l'aviez noté", CX, 1080, 104, "#ffd34d", { k: k - 1.35 }); txt("quelque part ?", CX, 1200, 104, "#ffd34d", { k: k - 1.42 }); const v = tremble(t, 5) * 4; rr(CX - 200, 1420 + v, 400, 560, 18, "#1c2126"); rr(CX - 160, 1480 + v, 320, 14, 7, "#2d343b"); rr(CX - 160, 1530 + v, 240, 14, 7, "#2d343b"); rr(CX - 160, 1580 + v, 280, 14, 7, "#2d343b"); }
+    else if (t < 9.05) { const k = t - 4.85; c.fillStyle = VERT; c.fillRect(0, 0, W, H); const u = ease((k - 1.35) / .4); if (u < 1) save(() => { c.globalAlpha = 1 - ease((k - 1.35) / .25); bloc("SI.", mix(420, 120, u), 1000, "#fff", k); }); if (u > 0) { save(() => { c.globalAlpha = u; bloc("SI.", 235, 290, "#fff", 9, 420); });
+        const im = IMG.oui1, w = 930, h = w * 236 / 1014, y = 590 + 900 * (1 - rebond((k - 1.45) / .4)), P = capture("oui1", CX - w / 2 + 4, y, w, h, 0, 0, 1014, 34); cadre(P, [36, 98, 975, 224], "#f5a524", prog(k, 2.1, .3), 8);
+        txt("Date, heure, nom, montant.", CX, 905, 68, "#fff", { k: k - 2.2 }); if (k > 2.6) { const z = rebond((k - 2.6) / .3); save(() => { c.translate(CX, 1130); c.scale(z, z); c.translate(-CX, -1130); txt("Pendant l'appel, vous touchez :", CX, 1035, 56, "#c9f0dc", { g: 700 }); capture("oui0", CX - 450, 1090, 900, 900 * 170 / 992, 50, 200, 992, 30); }); doigt((x, y) => [x, y], [CX + 240, 1140, CX + 300, 1200], k - 3.4); } } bloc("OUI", 1570, 280, "rgba(255,255,255,.13)", 9, 890); txt("C'EST NOTÉ.", CX, 1385, 170, "#ffd34d", { f: ANTON, k: k - 3.45 }); }
+    else { c.fillStyle = "#0b0d0f"; c.fillRect(0, 0, W, H); const g = c.createRadialGradient(CX, 600, 50, CX, 600, 1000); g.addColorStop(0, "rgba(11,127,91,.75)"); g.addColorStop(1, "rgba(11,127,91,0)"); c.fillStyle = g; c.fillRect(0, 0, W, H); fin(t - 9.05, { y: 400 }); }
+    fictif(t < 2.3 ? "#7d0f08" : "#14202a");
+  } };
+})();

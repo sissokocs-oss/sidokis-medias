@@ -78,3 +78,9 @@ d'essai en « 30 jours gratuits, sans engagement » ; rien d'autre ne change. Pr
 3. `python3 video.py <captures> <voitures> <sortie> [25|26|27|28] [--images]` : planche d'essai avec `--images`, sinon la vidéo finale.
 Pour un nouveau sujet : ajouter une entrée dans `V` (accroche, scènes, légendes). Zone sûre : rien d'utile sous y = 1500 ni à droite de x = 965.
 Musique : même synthèse originale que `lot_engine.py` (120 bpm, aucun échantillon), basse différente pour chaque vidéo.
+
+## Série « regarder jusqu'au bout » (29/12/2026 au 03/01/2027) et stories du 25 au 28/12
+`outils/serie_29_03/` : une forme différente par vidéo (scène d'atelier, jeu chronométré, compte interrompu, personnages, phrase seule, écran partagé), fin commune.
+1. `python3 captures.py <captures>` : vrais écrans du logiciel puis de la page « argent-qui-dort », sur 127.0.0.1:8887, base jetable, serveurs arrêtés à la fin .
+2. `python3 rendu.py <captures> <sortie> [29 30 31 1 2 3 125 126 127 128] [--images t1,t2,…]` : planche d'essai avec `--images`, sinon la vidéo (environ 1 min chacune).
+`moteur.js` = dessin commun ; `v29.js` … `v03.js` = une vidéo par fichier ; `stories.js` = les stories ; `son.py` = musiques et bruitages originaux, synthétisés.
