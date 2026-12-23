@@ -70,3 +70,11 @@ page « À facturer » réelle puis facture créée par « Facturer » (devis ac
 « Plus simple au quotidien. Plus d'argent en fin de mois. » à la fin de chaque nouvelle vidéo et de chaque nouveau visuel.
 `outils/fin_signature_ambre.py source sortie t_coupe_fin` la pose sur une vidéo ambre « ESSAYEZ DÈS AUJOURD'HUI » et corrige la ligne
 d'essai en « 30 jours gratuits, sans engagement » ; rien d'autre ne change. Premier usage : `2026-12-24-combien-ce-mois-signature.mp4`.
+
+## Série « une douleur, une preuve » (25 au 28/12/2026)
+`outils/serie_25_28/` : trois étapes, sur base jetable et garage fictif.
+1. `python3 voitures_dessinees.py <voitures>` : quatre vues dessinées d'une voiture inventée (aucune photo prise ailleurs).
+2. `python3 captures.py <captures> <voitures>` : lance le logiciel sur 127.0.0.1:8881, filme les vrais écrans, arrête le serveur et efface la base.
+3. `python3 video.py <captures> <voitures> <sortie> [25|26|27|28] [--images]` : planche d'essai avec `--images`, sinon la vidéo finale.
+Pour un nouveau sujet : ajouter une entrée dans `V` (accroche, scènes, légendes). Zone sûre : rien d'utile sous y = 1500 ni à droite de x = 965.
+Musique : même synthèse originale que `lot_engine.py` (120 bpm, aucun échantillon), basse différente pour chaque vidéo.
